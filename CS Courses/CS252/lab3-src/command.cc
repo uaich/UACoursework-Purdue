@@ -31,3 +31,19 @@ void expandAndInsert(SimpleCommand *sc, std::string *word) {
     (void)sc;
     (void)word;
 }
+
+static bool isParentBuiltin(const std::string &n) {
+    /* Guidance: Identify built-ins that must execute in the parent shell process
+     * rather than a forked child (cd, setenv, unsetenv, source). */
+    (void)n;
+    return false;
+}
+
+static int runParentBuiltin(SimpleCommand *c) {
+    /* Guidance: Execute parent built-ins directly in the shell process:
+     * - cd [dir]: chdir(dir) or chdir(getenv("HOME")) when no argument is given
+     * - setenv A B / unsetenv A: modify process environment
+     * - source file: open file and run shell_source(f) */
+    (void)c;
+    return -1;
+}
