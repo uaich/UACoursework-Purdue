@@ -67,3 +67,15 @@ static void deallocate_object(void *p) {
      *    - Neither neighbor UNALLOCATED: mark head UNALLOCATED and insert into its free list. */
     (void)p;
 }
+
+void *my_malloc(size_t size) {
+    /* Guidance: Lock the global allocator mutex, invoke allocate_object(size),
+     * unlock the mutex, and return the user payload pointer. */
+    return allocate_object(size);
+}
+
+void my_free(void *p) {
+    /* Guidance: Lock the global allocator mutex, invoke deallocate_object(p),
+     * and unlock the mutex. */
+    deallocate_object(p);
+}
