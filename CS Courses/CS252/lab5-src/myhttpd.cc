@@ -94,3 +94,24 @@ static const char *guessContentType(const char *filename) {
     (void)filename;
     return "application/octet-stream";
 }
+
+static void sendError(int fd, int code, const char *msg) {
+    /* Guidance: Write an HTTP/1.1 error status line, Server/Content-Type/Connection: close
+     * headers, blank CRLF line, and simple error body (e.g., 400 Bad Request, 404 Not Found). */
+    (void)fd;
+    (void)code;
+    (void)msg;
+}
+
+static void send401(int fd) {
+    /* Guidance: Write HTTP/1.1 401 Unauthorized including `WWW-Authenticate: Basic realm=...`
+     * header so browsers prompt the client for credentials. */
+    (void)fd;
+}
+
+static void serveFile(int fd, const char *filename) {
+    /* Guidance: Open filename (or handle directory listing / CGI / 404 if missing),
+     * write HTTP/1.1 200 OK + Content-Type headers, and stream file contents to fd. */
+    (void)fd;
+    (void)filename;
+}
