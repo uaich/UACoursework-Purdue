@@ -39,3 +39,18 @@ int main(int argc, char **argv) {
     printUsageAndExit();
     return 1;
 }
+
+void *threadMain(void *arg) {
+    /* Guidance: Used in -t (THREAD_MODE): extract client fd from arg, detach self,
+     * call processRequest(fd), close(fd), and return nullptr. */
+    (void)arg;
+    return nullptr;
+}
+
+void *poolWorker(void *arg) {
+    /* Guidance: Used in -p (POOL_MODE): loop forever acquiring a shared accept mutex around
+     * accept(masterSocket, ...), unlock before handling the request, run processRequest(fd),
+     * and close(fd). */
+    (void)arg;
+    return nullptr;
+}
