@@ -77,3 +77,20 @@ static bool checkAuth(const char *authHeader) {
     (void)authHeader;
     return false;
 }
+
+static void resolvePath(const char *reqPath, char *out, int outSize) {
+    /* Guidance: Map HTTP request path onto http-root-dir/htdocs (defaulting "/" to
+     * "/index.html"), map "/icons/..." or "/cgi-bin/..." if supported, and sanitize ".."
+     * segments to prevent directory traversal outside the document root. */
+    (void)reqPath;
+    (void)out;
+    (void)outSize;
+}
+
+static const char *guessContentType(const char *filename) {
+    /* Guidance: Return appropriate MIME Content-Type based on file extension
+     * (.html/.htm -> text/html, .gif -> image/gif, .jpg -> image/jpeg, .png -> image/png,
+     * .svg -> image/svg+xml, default -> text/plain). */
+    (void)filename;
+    return "application/octet-stream";
+}
