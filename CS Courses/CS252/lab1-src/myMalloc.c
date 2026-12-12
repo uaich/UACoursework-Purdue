@@ -55,3 +55,15 @@ static header *allocate_object(size_t raw_size) {
     (void)raw_size;
     return NULL;
 }
+
+static void deallocate_object(void *p) {
+    /* Guidance:
+     * 1. Ignore NULL pointers; convert user pointer p to header* via ptr_to_header(p).
+     * 2. Inspect left and right adjacent headers via boundary tags.
+     * 3. Handle all 4 coalescing cases:
+     *    - Both neighbors UNALLOCATED: unlink right, merge all three into left, update right's left_size, re-bucket left if its bin changed.
+     *    - Right UNALLOCATED only: unlink right, merge head + right, update next neighbor's left_size, insert merged head.
+     *    - Left UNALLOCATED only: merge head into left, update right's left_size, re-bucket left if its bin changed.
+     *    - Neither neighbor UNALLOCATED: mark head UNALLOCATED and insert into its free list. */
+    (void)p;
+}
