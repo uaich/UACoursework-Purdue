@@ -79,3 +79,18 @@ void my_free(void *p) {
      * and unlock the mutex. */
     deallocate_object(p);
 }
+
+void *my_calloc(size_t nmemb, size_t size) {
+    /* Guidance: Allocate nmemb * size bytes via my_malloc and zero-initialize the buffer. */
+    (void)nmemb;
+    (void)size;
+    return NULL;
+}
+
+void *my_realloc(void *ptr, size_t size) {
+    /* Guidance: Allocate a new buffer of `size`, copy existing bytes from `ptr`,
+     * free `ptr`, and return the new pointer. */
+    (void)ptr;
+    (void)size;
+    return NULL;
+}
