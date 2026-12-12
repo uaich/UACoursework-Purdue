@@ -1,0 +1,9 @@
+[REDACTED - Written answers omitted so this cannot be plagiarized]
+
+Student Experiments to Complete & Explain:
+1. thr1 vs thr2: Observe interleaved output across concurrent threads vs why calling an infinite print loop before pthread_create starves thread creation.
+2. Timing table: Measure and compare Real, User, and System (Kernel) time for:
+   - pthread_mutex (count)
+   - spin lock with sched/pthread_yield (count_spin)
+   - spin lock without yield (busy-waiting)
+   Explain why kernel time vs user CPU time differs between blocking mutexes and spinlocks.
