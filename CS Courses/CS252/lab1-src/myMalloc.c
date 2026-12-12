@@ -26,3 +26,11 @@ size_t calculateIdx(size_t size) {
     (void)size;
     return 0;
 }
+
+int is_free(header *hdr) {
+    /* Guidance: Check whether hdr currently resides in the overflow (N_LISTS - 1)
+     * free list, used to decide whether splitting or coalescing requires moving
+     * the block into a different free-list bucket. */
+    (void)hdr;
+    return 0;
+}
