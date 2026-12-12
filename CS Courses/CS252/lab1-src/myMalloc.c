@@ -41,3 +41,17 @@ void freelist_insertion(header *hdr) {
      * updating prev/next pointers for both empty and non-empty sentinel lists. */
     (void)hdr;
 }
+
+static header *allocate_object(size_t raw_size) {
+    /* Guidance:
+     * 1. Return NULL if raw_size == 0; compute aligned block size and starting bin index.
+     * 2. Search freelistSentinels from startIdx up to N_LISTS - 1 for a block >= new_size.
+     * 3. If remainder < minimum allocable block size, allocate the whole block (including
+     *    remainder), unlink from free list, and return block->data.
+     * 4. Otherwise split from the tail of the block, update sizes/left_size/ALLOCATED state
+     *    on the split block and its right neighbor, and re-bucket the leftover chunk if needed.
+     * 5. If no block fits, call allocate_chunk(ARENA_SIZE), coalesce with lastFencePost if
+     *    contiguous and unallocated (otherwise insert new chunk), and retry allocation. */
+    (void)raw_size;
+    return NULL;
+}
