@@ -47,3 +47,20 @@ static int runParentBuiltin(SimpleCommand *c) {
     (void)c;
     return -1;
 }
+
+Command::Command() {}
+void Command::insertSimpleCommand(SimpleCommand *simpleCommand) { (void)simpleCommand; }
+void Command::clear() {}
+void Command::print() {}
+
+void Command::execute() {
+    /* Guidance:
+     * 1. Save default stdin/stdout/stderr fds and open any input/output/error redirection files
+     *    (honoring append vs truncate and 0666 mode).
+     * 2. Block SIGCHLD while spawning pipeline stages so children aren't reaped before waitpid.
+     * 3. For each SimpleCommand, wire pipe() between stages via dup2(), handle parent built-ins,
+     *    or fork() + execvp() (handling printenv built-in or exit).
+     * 4. Restore default fds, wait for foreground processes (updating $? / $_), record $! for
+     *    background commands, clean up process substitutions, and reprint prompt. */
+    std::fprintf(stderr, "lab3 Command::execute stub: pipeline execution not implemented\n");
+}
