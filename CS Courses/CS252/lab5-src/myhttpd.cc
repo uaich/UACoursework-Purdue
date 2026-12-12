@@ -115,3 +115,10 @@ static void serveFile(int fd, const char *filename) {
     (void)fd;
     (void)filename;
 }
+
+void processRequest(int fd) {
+    /* Guidance: Read the HTTP request line ("METHOD PATH VERSION"), validate format, read
+     * remaining header lines up to the empty line (capturing Authorization header), enforce
+     * checkAuth() (sending 401 on failure), resolvePath(), and serve the requested resource. */
+    (void)fd;
+}
