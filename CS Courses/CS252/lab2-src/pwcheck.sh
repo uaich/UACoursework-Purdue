@@ -10,3 +10,14 @@ validate_password_args() {
     echo "pwcheck.sh stub: argument and character-class validation not implemented" >&2
     return 1
 }
+
+# Step 2 (score_password): Start score at password length, add +2 per special symbol,
+# +2 per digit, +1 per alpha char, then subtract 10 for repeated consecutive chars
+# and -3 each for 3+ consecutive lowercase, uppercase, or numeric characters.
+score_password() {
+    echo "pwcheck.sh stub: password strength scoring not implemented" >&2
+    return 1
+}
+
+validate_password_args "$@" || exit 1
+score_password "$@" || exit 1
