@@ -54,3 +54,26 @@ void *poolWorker(void *arg) {
     (void)arg;
     return nullptr;
 }
+
+static int b64Value(char c) {
+    /* Guidance: Map a single Base64 ASCII character ('A'-'Z', 'a'-'z', '0'-'9', '+', '/')
+     * to its 6-bit integer value [0..63], or -1 if invalid/padding. */
+    (void)c;
+    return -1;
+}
+
+static int base64Decode(const char *in, char *out, int outMax) {
+    /* Guidance: Decode 4-character Base64 quartets into up to 3 output bytes per quartet
+     * (handling '=' padding), NUL-terminate out, and return decoded byte count. */
+    (void)in;
+    (void)out;
+    (void)outMax;
+    return -1;
+}
+
+static bool checkAuth(const char *authHeader) {
+    /* Guidance: Verify HTTP Basic Authentication header ("Basic <b64>") by decoding the
+     * Base64 token and matching it against the configured "username:password" secret. */
+    (void)authHeader;
+    return false;
+}
