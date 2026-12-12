@@ -22,3 +22,31 @@ static std::string *buildWord(const char *t) {
     return new std::string("");
 }
 %}
+
+%{
+static std::string runSubshell(const std::string &cmd) {
+    /* Guidance: Implement $(cmd) command substitution by creating pipes, forking a child
+     * running the shell in subshell mode, writing cmd + newline to child stdin, reading
+     * stdout, replacing newlines with spaces, and waiting for the child process. */
+    (void)cmd;
+    return "";
+}
+
+static std::string makeProcSub(const std::string &cmd) {
+    /* Guidance: Implement <(cmd) process substitution by creating a temporary FIFO
+     * (mkdtemp + mkfifo) or pipe fd path, forking a child that redirects stdout to the FIFO
+     * and runs cmd, and registering the temporary path for deferred cleanup. */
+    (void)cmd;
+    return "";
+}
+
+void deferProcSubs(void) {
+    /* Guidance: Move active process-substitution temp paths to a deferred list so they
+     * outlive parsing until Command::execute finishes using them. */
+}
+
+void cleanupProcSubs(bool all) {
+    /* Guidance: Unlink/rmdir temporary process-substitution FIFOs once safe to remove. */
+    (void)all;
+}
+%}
