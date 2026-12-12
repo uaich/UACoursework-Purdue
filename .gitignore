@@ -1,0 +1,20 @@
+# Compiled binaries and object files
+*.o
+*.so
+*.a
+*.out
+core
+a.out
+
+# Editor swap / temporary files
+*.swp
+*.swo
+*.swn
+*~
+.DS_Store
+
+# Course local git logs and backup scratch artifacts
+.local.git.out
+mybackup/
+mydir/
+tmp
