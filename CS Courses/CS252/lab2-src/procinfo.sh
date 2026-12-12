@@ -10,3 +10,13 @@ collect_procinfo() {
     echo "procinfo.sh stub: /proc metric extraction not implemented" >&2
     return 1
 }
+
+# Step 2 (poll_procinfo): When `-t <secs> <pattern>` is passed, validate that
+# <pattern> is present and <secs> is a non-negative integer, then loop forever
+# printing process metrics and sleeping <secs> between iterations.
+poll_procinfo() {
+    echo "procinfo.sh stub: -t interval polling loop not implemented" >&2
+    return 1
+}
+
+collect_procinfo "$@" || poll_procinfo "$@" || exit 1
