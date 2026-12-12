@@ -34,3 +34,10 @@ int is_free(header *hdr) {
     (void)hdr;
     return 0;
 }
+
+void freelist_insertion(header *hdr) {
+    /* Guidance: Compute the destination free-list index for hdr and insert hdr at the
+     * front of the circular doubly-linked sentinel list (&freelistSentinels[idx]),
+     * updating prev/next pointers for both empty and non-empty sentinel lists. */
+    (void)hdr;
+}
