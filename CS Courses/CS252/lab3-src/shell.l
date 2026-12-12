@@ -50,3 +50,20 @@ void cleanupProcSubs(bool all) {
     (void)all;
 }
 %}
+
+%%
+/* Guidance: Define Flex lexer rules for redirections (>>&, >>, 2>, >&, >, <),
+ * pipeline (|), background (&), $(...) command substitution, <(...) process
+ * substitution, quoted strings, escaped characters, and plain WORD tokens. */
+.|\n    { /* non-working stub */ }
+%%
+
+void shell_init(void) {
+    /* Guidance: Initialize lexer input stream (e.g., yyrestart(stdin) / tty checks). */
+}
+
+void shell_source(void *f) {
+    /* Guidance: Switch Flex input buffer stack to read commands from sourced file f,
+     * execute yyparse(), and restore the prior buffer when EOF is reached. */
+    (void)f;
+}
