@@ -28,3 +28,24 @@ static void complete(int second_tab) {
      * sorted candidates on second_tab. */
     (void)second_tab;
 }
+
+static void tty_raw_mode(void) {
+    /* Guidance: Save original termios settings and disable ICANON/ECHO for raw key reads. */
+}
+
+static void tty_restore(void) {
+    /* Guidance: Restore original termios attributes before returning the completed line. */
+}
+
+char *read_line(void) {
+    /* Guidance: Enter raw mode, read characters/ANSI escape sequences in a loop:
+     * - printable ASCII: insert at cursor and shift tail right
+     * - Ctrl-A / Home, Ctrl-E / End, Left / Right arrows: move cursor
+     * - Up / Down arrows: history navigation
+     * - Backspace / Ctrl-H and Delete / Ctrl-D: edit buffer at cursor
+     * - Tab: invoke complete()
+     * - Ctrl-C: discard current buffer; Enter: save history, restore tty, return line. */
+    tty_raw_mode();
+    tty_restore();
+    return NULL;
+}
