@@ -18,3 +18,11 @@ size_t calculateSize(size_t raw_size) {
     (void)raw_size;
     return 0;
 }
+
+size_t calculateIdx(size_t size) {
+    /* Guidance: Map the block's usable payload size to a segregated free-list index
+     * in [0, N_LISTS - 1]. Sizes larger than the largest fixed-size bin map to the
+     * overflow list at N_LISTS - 1. */
+    (void)size;
+    return 0;
+}
