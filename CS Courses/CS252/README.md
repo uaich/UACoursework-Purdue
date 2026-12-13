@@ -16,3 +16,10 @@
 | `lab3-src` | Unix Shell (`shell`) | Non-working stubs with per-component guidance |
 | `lab4-src` | Concurrency, Locks & Syscalls | Non-working stubs with per-program guidance |
 | `lab5-src` | Concurrent HTTP Server (`myhttpd`) | Non-working stubs with per-handler guidance |
+
+Overall, a pretty cool class. 
+
+It got hard in some parts, like lab 1 and lab 3, but you just have to make sure to go to the lectures and office hours to take a proper stab at the coursework. 
+
+I rlly liked the professor, he explained things well and took very strict attendance, but it was worth it. Extra credit for participation as well, which is nice. 
+
