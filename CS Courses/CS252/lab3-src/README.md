@@ -10,7 +10,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090d16,55:1c1917,100:785e2a&height=135&section=header&text=Lab%203%20%C2%B7%20Custom%20Unix%20Shell&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=CS%20252%20Systems%20Programming%20%7C%20Lexer%2C%20Parser%2C%20Pipelines%20%26%20Line%20Editor&descSize=13&descAlignY=68&descColor=fde68a" alt="Lab 3 Custom Unix Shell Banner" />
+<img width="100%" src="../../../.github/banners/lab3-header.svg" alt="Lab 3 Custom Unix Shell Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Languages-C%20%2B%20C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C and C++" />

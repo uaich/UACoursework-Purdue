@@ -1,0 +1,24 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Purdue Coursework Archive Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#1C1917"/>
+      <stop offset="100%" stop-color="#292011"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CFB991" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#CFB991" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CFB991" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="1198" height="70" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="72" fill="url(#footGrad)"/>
+    <path d="M0 44 C 320 18, 780 62, 1200 28 L 1200 72 L 0 72 Z" fill="#CFB991" fill-opacity="0.08"/>
+    <rect x="0" y="0" width="1200" height="1.5" fill="url(#footLine)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="70" rx="12" stroke="#CFB991" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="600" y="38" text-anchor="middle" dominant-baseline="middle" fill="#CFB991" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">PURDUE UNIVERSITY · COMPUTER SCIENCE ARCHIVE · UAICH</text>
+</svg>

@@ -14,7 +14,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:090d16,55:1c1917,100:785e2a&height=165&section=header&text=CS%20252%20%C2%B7%20Systems%20Programming&fontSize=40&fontColor=f8fafc&animation=fadeIn&fontAlignY=40&desc=Purdue%20University%20%7C%20Educational%20Stubs%20%26%20Architecture%20Notes&descSize=14&descAlignY=63&descColor=fde68a" alt="CS 252 Systems Programming Banner" />
+<img width="100%" src="../../.github/banners/cs252-header.svg" alt="CS 252 Systems Programming Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Course-CS%20252-CFB991?style=flat-square&labelColor=000000" alt="CS 252" />

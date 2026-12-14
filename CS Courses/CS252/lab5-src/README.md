@@ -9,7 +9,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090d16,55:1c1917,100:785e2a&height=135&section=header&text=Lab%205%20%C2%B7%20Concurrent%20HTTP%20Server&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=CS%20252%20Systems%20Programming%20%7C%20myhttpd%20Educational%20Stubs&descSize=13&descAlignY=68&descColor=fde68a" alt="Lab 5 Concurrent HTTP Server Banner" />
+<img width="100%" src="../../../.github/banners/lab5-header.svg" alt="Lab 5 Concurrent HTTP Server Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />

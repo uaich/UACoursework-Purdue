@@ -10,7 +10,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090d16,55:1c1917,100:785e2a&height=135&section=header&text=Lab%202%20%C2%B7%20Bash%20Shell%20Scripting&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=CS%20252%20Systems%20Programming%20%7C%20Linux%20CLI%20Utilities%20Stubs&descSize=13&descAlignY=68&descColor=fde68a" alt="Lab 2 Bash Shell Scripting Banner" />
+<img width="100%" src="../../../.github/banners/lab2-header.svg" alt="Lab 2 Bash Shell Scripting Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Shell-GNU%20Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="GNU Bash" />

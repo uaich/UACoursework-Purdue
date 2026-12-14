@@ -8,7 +8,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:090d16,55:1c1917,100:785e2a&height=165&section=header&text=CS%20307%20%C2%B7%20Software%20Engineering%20I&fontSize=38&fontColor=f8fafc&animation=fadeIn&fontAlignY=40&desc=Purdue%20University%20%7C%20TwoPurdue%20Team%20Project%20%26%20Course%20Reflection&descSize=14&descAlignY=63&descColor=fde68a" alt="CS 307 Software Engineering I Banner" />
+<img width="100%" src="../../.github/banners/cs307-header.svg" alt="CS 307 Software Engineering I Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Course-CS%20307-CFB991?style=flat-square&labelColor=000000" alt="CS 307" />

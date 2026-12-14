@@ -9,7 +9,7 @@
 </p>
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:090d16,55:1c1917,100:785e2a&height=135&section=header&text=Lab%200%20%C2%B7%20x86-64%20Assembly%20%26%20GDB&fontSize=34&fontColor=f8fafc&animation=fadeIn&fontAlignY=42&desc=CS%20252%20Systems%20Programming%20%7C%20Educational%20Stubs&descSize=13&descAlignY=68&descColor=fde68a" alt="Lab 0 x86-64 Assembly and GDB Banner" />
+<img width="100%" src="../../../.github/banners/lab0-header.svg" alt="Lab 0 x86-64 Assembly and GDB Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Architecture-x86--64%20(System%20V%20ABI)-000000?style=flat-square&logo=intel&logoColor=CFB991" alt="x86-64 System V ABI" />
